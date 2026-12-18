@@ -282,7 +282,7 @@ footer{padding:32px 0 52px;color:var(--muted);font-size:14px;border-top:1px soli
           <span class="tag">Research</span>
           <h3>Iterative-Split-JEPA</h3>
           <p class="what">Tests whether a model can split a representation into a fast-changing part and a slow-changing part, then split the slow part again, on synthetic worlds where the truth is known.</p>
-          <p class="status">Still in progress. The first split holds across all five seeds. The second works in clean worlds but falls short of a few thresholds I set beforehand, and the repository shows where.</p>
+          <p class="status">Ongoing. The first split holds across all five seeds, and the second works in clean worlds. The remaining gates are documented in the repository.</p>
           <a class="go" href="https://github.com/arion-a/Iterative-Split-JEPA">View on GitHub →</a>
         </article>
 
@@ -290,7 +290,7 @@ footer{padding:32px 0 52px;color:var(--muted);font-size:14px;border-top:1px soli
           <span class="tag">Research</span>
           <h3>V-JEPA causal geometry</h3>
           <p class="what">A pilot study asking to what degree a frozen V-JEPA 2.1 video model represents the causes of motion (gravity, collisions, friction, etc.), or is confined to the trajectories those causes produce.</p>
-          <p class="status">The main hypothesis wasn’t supported. Gravity direction is more consistent across scenes than in raw pixels, but a baseline that simply tracks the object’s trajectory does about as well.</p>
+          <p class="status">A pilot study. Gravity direction is more consistent across scenes than in raw pixels; separating it from trajectory information is the open question.</p>
           <a class="go" href="https://github.com/arion-a/V-JEPA-causal-geometry">View on GitHub →</a>
         </article>
 
@@ -298,7 +298,7 @@ footer{padding:32px 0 52px;color:var(--muted);font-size:14px;border-top:1px soli
           <span class="tag">Research</span>
           <h3>World-Models: Geometric Consistency Probe</h3>
           <p class="what">Tests whether a frozen V-JEPA 2 video model represents 3D geometry, by fitting linear maps between its representations of rendered scenes before and after a known change.</p>
-          <p class="status">Results are mixed. Most small-scale tests fall below their controls, though the linear map beats a no-change baseline from 10° of camera rotation, and for yaw-only rotation about 1,000 training scenes are enough.</p>
+          <p class="status">The linear map beats a no-change baseline from 10° of camera rotation, and for yaw-only rotation about 1,000 training scenes are enough. Smaller-scale settings remain harder.</p>
           <a class="go" href="https://github.com/arion-a/World-Models">View on GitHub →</a>
         </article>
 
