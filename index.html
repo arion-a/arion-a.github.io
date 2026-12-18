@@ -275,16 +275,15 @@ footer{padding:32px 0 52px;color:var(--muted);font-size:14px;border-top:1px soli
           <span class="tag">Research</span>
           <h3>SIEVE-JEPA</h3>
           <p class="what">A method for separating individual variables from learned representations, after the encoder is trained and without reconstruction or retraining. One route uses matched pairs of states that share a single variable; the other uses how fast each variable changes over time.</p>
-          <p class="status"><strong>Code released.</strong> Includes tests and a quick reproduction script (about a minute on a CPU). Full-size runs on real datasets such as Shapes3D and PickCube need the datasets.</p>
-          <a class="go" href="https://github.com/arion-a/SIEVE-JEPA">View on GitHub →</a>
-          <a class="go" href="https://sievejepa.github.io/">Technical write-up →</a>
+          <p class="status">The write-up, with results on synthetic and rendered worlds, lives on its own project page.</p>
+          <a class="go" href="https://sievejepa.github.io/">Project page →</a>
         </article>
 
         <article class="card">
           <span class="tag">Research</span>
           <h3>Iterative-Split-JEPA</h3>
           <p class="what">Tests whether a model can split a representation into a fast-changing part and a slow-changing part, then split the slow part again, on synthetic worlds where the truth is known.</p>
-          <p class="status"><strong>In progress.</strong> One split passes on all 5 seeds. The second split works in clean worlds but misses some of its own pre-set gates, and the repository reports those misses.</p>
+          <p class="status">Still in progress. The first split holds across all five seeds. The second works in clean worlds but falls short of a few thresholds I set beforehand, and the repository shows where.</p>
           <a class="go" href="https://github.com/arion-a/Iterative-Split-JEPA">View on GitHub →</a>
         </article>
 
@@ -292,7 +291,7 @@ footer{padding:32px 0 52px;color:var(--muted);font-size:14px;border-top:1px soli
           <span class="tag">Research</span>
           <h3>V-JEPA causal geometry</h3>
           <p class="what">A pilot study asking to what degree a frozen V-JEPA 2.1 video model represents the causes of motion (gravity, collisions, friction, etc.), or is confined to the trajectories those causes produce.</p>
-          <p class="status"><strong>Pilot complete, main hypothesis not supported.</strong> The gravity direction is more alike across scenes than for raw pixels, but it cannot be told apart from a baseline that tracks the object’s trajectory.</p>
+          <p class="status">The main hypothesis wasn’t supported. Gravity direction is more consistent across scenes than in raw pixels, but a baseline that simply tracks the object’s trajectory does about as well.</p>
           <a class="go" href="https://github.com/arion-a/V-JEPA-causal-geometry">View on GitHub →</a>
         </article>
 
@@ -300,7 +299,7 @@ footer{padding:32px 0 52px;color:var(--muted);font-size:14px;border-top:1px soli
           <span class="tag">Research</span>
           <h3>World-Models: Geometric Consistency Probe</h3>
           <p class="what">Tests whether a frozen V-JEPA 2 video model represents 3D geometry, by fitting linear maps between its representations of rendered scenes before and after a known change.</p>
-          <p class="status"><strong>Mixed.</strong> Most small-scale tests fall below their controls. The linear map beats “assume nothing changed” from 10° of camera rotation, and for yaw-only rotation it succeeds with about 1,000 training scenes.</p>
+          <p class="status">Results are mixed. Most small-scale tests fall below their controls, though the linear map beats a no-change baseline from 10° of camera rotation, and for yaw-only rotation about 1,000 training scenes are enough.</p>
           <a class="go" href="https://github.com/arion-a/World-Models">View on GitHub →</a>
         </article>
 
@@ -308,7 +307,7 @@ footer{padding:32px 0 52px;color:var(--muted);font-size:14px;border-top:1px soli
           <span class="tag">Tool</span>
           <h3>lexibridge</h3>
           <p class="what">An MCP server that lets an LLM client search a vault of legal documents and draft clauses, memos and summaries, optionally grounded in the retrieved text.</p>
-          <p class="status"><strong>Built.</strong> Five tools, deployable as one container.&nbsp;</p>
+          <p class="status">Five tools, packaged as a single container.</p>
           <a class="go" href="https://github.com/arion-a/lexibridge">View on GitHub →</a>
         </article>
 
