@@ -202,8 +202,9 @@ footer{padding:32px 0 52px;color:var(--muted);font-size:14px;border-top:1px soli
   <section id="featured" style="padding-top:0">
     <div class="wrap">
       <p class="eyebrow">Featured work</p>
-      <h2>SIEVE-JEPA: separating individual variables from learned representations.</h2>
-      <p class="lede">A learned representation mixes several variables together. Two procedures separate them on a frozen encoder, with no reconstruction and no retraining.</p>
+      <h2>SIEVE-JEPA: variables that let a model see the future.</h2>
+      <p class="lede">How do you create a representation that helps you predict, plan and simulate the world, even on data the model has never seen? Some variables, like speed or energy, are more abstract than others, like shape or colour, and see much further ahead. A representation that preserves this will have a significant advantage.</p>
+      <p>The first step is to separate the variables mixed inside a learned representation. I do this on a frozen encoder, with no reconstruction and no retraining.</p>
       <p><strong>Achieves 0.98 latent MCC on identical-footprint benchmarks and ≤ 0.07 leakage across frozen DINOv2 and V-JEPA 2.1 encoders.</strong></p>
       <video controls preload="metadata" playsinline poster="https://sievejepa.github.io/assets/video_poster.jpg" style="display:block;width:100%;height:auto;margin:20px 0;border:1px solid var(--border);border-radius:var(--radius)">
         <source src="https://sievejepa.github.io/assets/sieve_overview.mp4" type="video/mp4">
